@@ -1,0 +1,15 @@
+# Data & caches
+data/
+cached_activations/
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Env
+.env
