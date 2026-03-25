@@ -47,7 +47,7 @@ Adapted the paper's SAE experiment for CIFAR-10 using WideResNet-28-10 models fr
 | Sparsity → superposition → vulnerability | Monotonic increase | ✅ Confirmed |
 | Adversarial training reduces superposition | FPD drops | ✅ Confirmed |
 | Antipodal dip in vulnerability | Dip at FPD ≈ 2 | ✅ Confirmed |
-| Robust models → lower SAE loss | Lower MSE at same k | ❌ Reversed |
+| Robust models → lower SAE loss | Lower MSE at same k | Inconclusive |
 
 ## Files
 
