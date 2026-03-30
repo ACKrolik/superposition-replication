@@ -1,6 +1,6 @@
 # Replication: "Adversarial Examples Are Not Bugs, They Are Superposition"
 
-Partial replication of [Gorton & Lewis (2025)](https://arxiv.org/abs/2508.17456v2) for the [Second Look Research Fellowship](https://www.existentialrisklab.org/) application.
+Partial replication of [Gorton & Lewis (2025)](https://arxiv.org/abs/2508.17456v2).
 
 ## Quick Start
 
